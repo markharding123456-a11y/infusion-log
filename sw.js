@@ -1,6 +1,6 @@
 // Keeps the app working offline. It only ever stores the app's own files, never a person's entries.
-const CACHE = 'infusion-log-1';
-const FILES = ['./', 'manifest.webmanifest', 'fonts/fonts.css', 'fonts/barlow-latin-400-normal.woff2', 'fonts/barlow-latin-500-normal.woff2', 'fonts/barlow-latin-600-normal.woff2', 'fonts/barlow-semi-condensed-latin-600-normal.woff2', 'fonts/barlow-semi-condensed-latin-700-normal.woff2', 'vendor/jspdf.umd.min.js', 'vendor/jspdf.plugin.autotable.min.js', 'icons/192.png'];
+const CACHE = 'infusion-log-3';
+const FILES = ['./', 'manifest.webmanifest', 'fonts/fonts.css', 'fonts/barlow-latin-400-normal.woff2', 'fonts/barlow-latin-500-normal.woff2', 'fonts/barlow-latin-600-normal.woff2', 'fonts/barlow-semi-condensed-latin-600-normal.woff2', 'fonts/barlow-semi-condensed-latin-700-normal.woff2', 'fonts/baloo-2-latin-700-normal.woff2', 'vendor/jspdf.umd.min.js', 'vendor/jspdf.plugin.autotable.min.js', 'icons/192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('infusion-log-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 // Newest version first when online, saved copy when not.

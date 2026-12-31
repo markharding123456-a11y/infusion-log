@@ -1,6 +1,6 @@
-# Infusion log
+# Zebby
 
-A phone-first log for people on immunoglobulin therapy (SCIG or IVIG) for CVID and other primary immunodeficiencies. It replaces the paper binder.
+A phone-first infusion log for people on immunoglobulin therapy (SCIG or IVIG) for CVID and other primary immunodeficiencies. It replaces the paper binder.
 
 **Status: early test version.** Keep your paper records while testing.
 
@@ -11,11 +11,13 @@ A phone-first log for people on immunoglobulin therapy (SCIG or IVIG) for CVID a
 - Weekly dose plan with totals and missed infusions
 - Daily symptoms, infections, lab results and appointments
 - Doctor summary as a PDF, lot numbers as a spreadsheet, and backup and restore
+- Photos of reactions, kept on the device and included in backups and the PDF
+- Kid mode: a zebra that grows and gains a stripe with each infusion. The child picks the colour. Nothing is lost for a late or missed infusion
 - Setup that lets each person choose what to track
 
 ## Where the data goes
 
-Entries stay in the browser storage of the device they are typed on. There is no account and no server, and the page's content security policy blocks it from contacting any other site. That also means clearing the browser erases the log, so save a backup often.
+Entries and photos stay in the browser storage of the device they are typed on. There is no account and no server, and the page's content security policy blocks it from contacting any other site. That also means clearing the browser erases the log, so save a backup often.
 
 ## Not medical advice
 
@@ -30,4 +32,4 @@ It is a static site with no build step. Serve the folder with any web server, fo
 | `index.html` | The whole app |
 | `sw.js` | Offline support. Change `CACHE` when files are added or removed |
 | `vendor/` | jsPDF 2.5.2 and jsPDF-AutoTable 3.8.4 (MIT) |
-| `fonts/` | Barlow (SIL Open Font License) |
+| `fonts/` | Barlow and Baloo 2 (SIL Open Font License) |
